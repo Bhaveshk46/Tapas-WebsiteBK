@@ -533,7 +533,7 @@ export default function AboutPage() {
                 to reflect, track personal growth over time, and notice the shift that regular
                 practice brings.
               </p>
-         {"//get in touch content - add like wanna give feedback and feedback section"} 
+      
             </div>
             <div className="pt-4 border-t border-tapas-border flex items-start gap-2.5 bg-tapas-sky/40 -mx-7 md:-mx-8 -mb-7 md:-mb-8 p-4 px-7 md:px-8">
               <IconCheck />
