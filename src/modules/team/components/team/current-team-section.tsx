@@ -51,9 +51,7 @@ export function CurrentTeamSection() {
                   2026–2027
                 </h3>
               </div>
-              <span className="shrink-0 rounded-full border border-[#c8e3f8] bg-white px-3 py-1.5 text-xs font-medium text-[#4a6283]">
-                {currentTeam.length} members
-              </span>
+          
             </div>
             <TeamMemberList members={currentTeam} />
           </div>

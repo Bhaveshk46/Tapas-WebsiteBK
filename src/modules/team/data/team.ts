@@ -7,22 +7,23 @@ export const currentTeam: readonly TeamMember[] = [
     leadershipRole: 'president',
   },
   {
-    name: 'Kritika Kumar',
-    designation: 'Vice President & Event Head',
-    leadershipRole: 'vice-president',
-  },
-  {
     name: 'Abhro Das',
     designation: 'Secretary',
     leadershipRole: 'secretary',
   },
+  {
+    name: 'Kritika Kumar',
+    designation: 'Vice President & Event Head',
+    leadershipRole: 'vice-president',
+  },
+  
   {
     name: 'Nishit Kadam',
     designation: 'Vice Secretary & Publicity Head',
     leadershipRole: 'vice-secretary',
   },
   { name: 'Hrishikesh Bodhle', designation: 'Graphics Head' },
-  { name: 'Shreya M', designation: 'Co-Graphics Head' },
+  { name: 'Shreya Mavle', designation: 'Co-Graphics Head' },
   { name: 'Prem Prajapati', designation: 'Co-Social Media Head' },
   { name: 'Piyush Manjulkar', designation: 'Video Editing Head & Co-Coverage Head' },
   { name: 'Riya Patro', designation: 'Creative Head' },
