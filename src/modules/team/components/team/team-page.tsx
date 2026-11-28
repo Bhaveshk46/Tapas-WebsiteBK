@@ -12,10 +12,7 @@ export function TeamPage() {
         >
           <div className="grid gap-9 lg:grid-cols-[minmax(0,1.35fr)_minmax(250px,0.65fr)] lg:items-end lg:gap-12">
             <div>
-              <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#0b78c8]">
-                <span aria-hidden="true" className="size-1.5 rounded-full bg-[#0b78c8]" />
-                PILLAI UNIVERSITY · EST. 2019
-              </p>
+          
               <h1
                 id="team-intro-heading"
                 className="mt-5 max-w-3xl text-5xl font-medium leading-[1.04] tracking-[-0.055em] text-[#1f3a5f] sm:text-6xl lg:text-7xl"

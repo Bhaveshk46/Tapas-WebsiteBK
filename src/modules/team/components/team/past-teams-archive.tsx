@@ -47,12 +47,10 @@ export function PastTeamsArchive() {
             className="mt-3 text-3xl font-medium tracking-[-0.04em] text-[#1f3a5f] sm:text-4xl"
             style={{ fontFamily: 'var(--font-heading), Georgia, serif' }}
           >
-            PAST TEAMS: The Leaders Who Built a Legacy
+            Past Teams: The Leaders Who Built a Legacy
           </h2>
         </div>
-        <p className="max-w-sm text-sm leading-6 text-[#4a6283]">
-          Each term carries its own people, ideas, and shared work.
-        </p>
+       
       </div>
 
       <div
@@ -122,9 +120,7 @@ export function PastTeamsArchive() {
                 {selectedTeam.academicYear}
               </h3>
             </div>
-            <span className="shrink-0 rounded-full border border-[#c8e3f8] bg-white px-3 py-1.5 text-xs font-medium text-[#4a6283]">
-              {selectedTeam.members.length} members
-            </span>
+           
           </div>
           <TeamMemberList members={selectedTeam.members} />
         </div>
