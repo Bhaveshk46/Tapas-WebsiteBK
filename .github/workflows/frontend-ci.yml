@@ -74,6 +74,7 @@ jobs:
           node-version-file: '.nvmrc'
           cache: npm
       - run: npm ci
+      - run: npm run setup:styles
       - run: npm run build
       - name: Start the built site and check the homepage
         shell: bash
