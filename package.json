@@ -14,8 +14,9 @@
     "predev": "npm run styles",
     "typecheck": "tsc --noEmit",
     "setup:styles": "npm --prefix tools/team-styles ci --ignore-scripts --no-audit --no-fund",
+    "postinstall": "npm run setup:styles",
     "verify:local": "node scripts/verify-local.mjs"
-  },
+     },
   "dependencies": {
     "lucide-react": "^1.16.0",
     "motion": "^14.14.0",
