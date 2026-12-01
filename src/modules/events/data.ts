@@ -4,16 +4,16 @@ export const upcomingEvents: UpcomingEvent[] = [
   {
     id: 'panvel-ashram-visit-2026',
     title: 'Panvel Ashram Visit',
-    date: 'Nov 2026',
+    date: 'Dec 2026',
     location: 'SRCM Panvel Ashram',
     image: '/images/events-page/upcoming-ashram-visit.jpg',
     tag: 'Upcoming',
   },
   {
-    id: 'dhyanotsav-sy-2026',
-    title: 'Dhyanotsav for SY Students',
+    id: 'dhyanotsav-fy-2026',
+    title: 'Dhyanotsav for FY Students',
     date: 'Dec 2026 (tentative)',
-    location: 'Pillai College of Engineering',
+    location: 'Pillai University',
     image: '/images/events-page/upcoming-dhyanotsav.jpg',
     tag: 'Tentative',
   },
@@ -56,12 +56,12 @@ export const pastEvents: PastEvent[] = [
     location: 'Online (Google Meet)',
     students: '150+ participants',
     description:
-      "Skill Enhancement Day webinar titled 'ANTARDHYANAM – Finding Stillness in a Restless World' organized in collaboration with Heartfulness and Pillai University. Featuring university dignitaries and certified trainers, the session introduced students to practical meditation techniques, mindful self-regulation, chair yoga, and five core principles for integrating stillness into daily academic life.",
+      "Skill Enhancement Day webinar titled 'ANTARDHYANAM – Finding Stillness in a Restless World' organized in collaboration with Heartfulness and Pillai University. Featuring university dignitaries and certified trainers, the session introduced students to practical meditation techniques, self-regulation, chair yoga, and five core principles for integrating stillness into daily academic life.",
     photos: eventPhotos('antardhyanam-2026', 5, 'Skill Enhancement Day (ANTARDHYANAM)'),
   },
   {
     id: 'nba-inspection-visit-2026',
-    title: 'NBA Inspection Visit Exhibition',
+    title: 'NBA Visit',
     year: '2026',
     date: '11–12 Sep 2026',
     time: 'Campus Inspection Hours',
@@ -69,7 +69,7 @@ export const pastEvents: PastEvent[] = [
     students: '10 committee members',
     description:
       'TAPAS, along with Heartfulness, participated in the two-day National Board of Accreditation (NBA) Inspection Visit. The committee designed and operated an interactive exhibition stall showcasing TAPAS milestones, past events, photos, and wellness literature to visiting NBA dignitaries, illustrating the promotion of meditation and mental well-being on campus.',
-    photos: eventPhotos('nba-inspection-visit-2026', 6, 'NBA Inspection Visit Exhibition'),
+    photos: eventPhotos('nba-inspection-visit-2026', 6, 'NBA Visit'),
   },
   {
     id: 'nasha-mukt-yuva-2026',
@@ -128,7 +128,7 @@ export const pastEvents: PastEvent[] = [
     location: 'P. C. Saxena Auditorium, IIT Bombay',
     students: '75+ participants',
     description:
-      'Organized by Heartfulness in collaboration with Yogastha, Flourishing Hub IIT Bombay, and TAPAS at the P. C. Saxena Auditorium. The summit featured guided Heartfulness meditation, accessible Chair Yoga, Brighter Minds cognitive exercises, keynote addresses by Shri Sanjay Bhatia (Former IAS) and Dr. Deepak Marla, and a panel discussion on mindfulness in leadership and education.',
+      'Organized by Heartfulness in collaboration with Yogastha, Flourishing Hub IIT Bombay, and TAPAS at the P. C. Saxena Auditorium. The summit featured guided Heartfulness meditation, accessible Chair Yoga, Brighter Minds cognitive exercises, keynote addresses by Shri Sanjay Bhatia (Former IAS) and Dr. Deepak Marla, and a panel discussion on wellness in leadership and education.',
     photos: eventPhotos('yogmahotsav-summit-2026', 6, 'IIT Bombay Wellness Fest – Yogmahotsav Summit'),
   },
   {
@@ -163,7 +163,7 @@ export const pastEvents: PastEvent[] = [
     location: 'Online',
     students: '20 participants',
     description:
-      'An immersive 21-day meditation journey designed around the 21-Day habit formation rule to make mindfulness a daily lifestyle habit. Led by faculty coordinator Shilpa Mondkar Ma’am with special guest sessions by Dr. Nivedita Shreyans, the program taught core meditation techniques including the Water Visualization Method and five essential steps for cultivating inner stillness.',
+      'An immersive 21-day meditation journey designed around the 21-Day habit formation rule to make meditation a daily lifestyle habit. Led by faculty coordinator Shilpa Mondkar Ma’am with special guest sessions by Dr. Nivedita Shreyans, the program taught core meditation techniques including the Water Visualization Method and five essential steps for cultivating inner stillness.',
     photos: eventPhotos('21-days-meditation-2026', 4, '21 Days Meditation Challenge'),
   },
   {
@@ -220,7 +220,7 @@ export const pastEvents: PastEvent[] = [
     location: 'Tilak Education Society, YMT & Partner Campuses',
     students: '1000+',
     description:
-      'Organized and coordinated across multiple partner colleges including Tilak Education Society and YMT Colleges. The three-day wellness festival engaged youth through mindfulness sessions, experiential meditation workshops, and health awareness drives.',
+      'Organized and coordinated across multiple partner colleges including Tilak Education Society and YMT Colleges. The three-day wellness festival engaged youth through meditation sessions, experiential workshops, and health awareness drives.',
     photos: eventPhotos('wellness-fest-2025', 6, 'Wellness Fest 2025'),
   },
   {
@@ -232,7 +232,7 @@ export const pastEvents: PastEvent[] = [
     location: 'Online',
     students: '25–30 participants',
     description:
-      'TAPAS successfully conducted Dhyanratri 2025, a 9-day meditation initiative during Navratri. Conducted online by Shilpa Mondkar Ma’am, each 30-minute evening session introduced guided meditation, simple breathing exercises, and mindfulness techniques to help students relieve academic anxiety and build a lasting daily meditation habit.',
+      'TAPAS successfully conducted Dhyanratri 2025, a 9-day meditation initiative during Navratri. Conducted online by Shilpa Mondkar Ma’am, each 30-minute evening session introduced guided meditation, simple breathing exercises, and relaxation techniques to help students relieve academic anxiety and build a lasting daily meditation habit.',
     photos: eventPhotos('dhyanratri-2025', 3, 'Dhyanratri 2025'),
   },
   {
@@ -260,7 +260,7 @@ export const pastEvents: PastEvent[] = [
     year: '2024',
     location: 'Marine Drive, Mumbai',
     description:
-      'A vibrant celebration of International Yoga Day held at Marine Drive, Mumbai. Participants gathered by the bay for sunrise yoga asanas, guided relaxation, and mindfulness by the sea.',
+      'A vibrant celebration of International Yoga Day held at Marine Drive, Mumbai. Participants gathered by the bay for sunrise yoga asanas and guided relaxation by the sea.',
     photos: eventPhotos('yoga-by-the-bay-2024', 2, 'International Yoga Day – Yoga by the Bay'),
   },
   {
@@ -342,7 +342,7 @@ export const pastEvents: PastEvent[] = [
     location: 'Pillai College Auditorium',
     students: '150+ abhyasis',
     description:
-      'TAPAS, in collaboration with the Heartfulness Institute and SRCM Panvel Ashram, organized a serene Sunday Group Meditation session on 5th February at the Pillai College Auditorium. Over 150 abhyasis participated in the event, which aimed to promote inner peace, emotional well-being, and mindfulness. The volunteers from TAPAS efficiently guided participants, ensuring smooth coordination and a calm atmosphere throughout the session.',
+      'TAPAS, in collaboration with the Heartfulness Institute and SRCM Panvel Ashram, organized a serene Sunday Group Meditation session on 5th February at the Pillai College Auditorium. Over 150 abhyasis participated in the event, which aimed to promote inner peace and emotional well-being. The volunteers from TAPAS efficiently guided participants, ensuring smooth coordination and a calm atmosphere throughout the session.',
     photos: eventPhotos('sunday-group-meditation-2023', 5, 'Sunday Group Meditation'),
   },
   {
@@ -373,7 +373,7 @@ export const pastEvents: PastEvent[] = [
     location: 'Kanha Shanti Vanam',
     students: '700',
     description:
-      "National Youth Sangam at Kanha Shanti Vanam empowers youth through leadership, unity, and spiritual growth. It lets students visit the world's largest meditation hall and connect with peers nationwide. The visit deepens Heartfulness practice through guided group meditation and interactive sessions. Students learn practical mindfulness techniques to build focus, purpose, and emotional resilience.",
+      "National Youth Sangam at Kanha Shanti Vanam empowers youth through leadership, unity, and spiritual growth. It lets students visit the world's largest meditation hall and connect with peers nationwide. The visit deepens Heartfulness practice through guided group meditation and interactive sessions. Students learn practical meditation techniques to build focus, purpose, and emotional resilience.",
     photos: eventPhotos('kanha-shanti-vanam-2022', 4, 'Kanha Shanti Vanam Visit'),
   },
 ];
