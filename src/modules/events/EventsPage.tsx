@@ -142,16 +142,21 @@ export default function EventsPage() {
   return (
     <main className="blue-source events-theme min-h-screen bg-tapas-bg px-5 pb-24 pt-10 md:px-8 md:pt-14">
       <div className="mx-auto w-full max-w-[1200px]">
-        <header className="rounded-[18px] border border-tapas-border bg-tapas-soft px-5 py-10 text-center sm:px-10 sm:py-14">
-          <p className="mb-2 text-[0.8rem] font-bold uppercase tracking-[0.14em] text-tapas-accent">
-            Moments from our community
-          </p>
-          <h1 className="font-heading text-[clamp(2rem,4vw,3rem)] font-semibold text-tapas-text">
-            Events
-          </h1>
+        <header className="pt-4 pb-6 md:pt-6 border-b border-tapas-border">
+          <div className="flex flex-col items-start max-w-[850px]">
+            <span className="inline-block text-[0.8rem] md:text-[0.85rem] font-bold tracking-[0.14em] uppercase text-tapas-accent mb-3">
+              Moments from our community
+            </span>
+            <h1 className="font-heading text-[clamp(2.4rem,5vw,3.5rem)] font-semibold text-tapas-text leading-[1.15] mb-4 tracking-tight">
+              Events
+            </h1>
+            <p className="text-[clamp(1.05rem,1.8vw,1.2rem)] text-tapas-muted leading-[1.68] max-w-[42rem]">
+              Explore upcoming campus sessions, retreats, and highlights from our past community gatherings.
+            </p>
+          </div>
         </header>
 
-        <section className="mt-16" aria-labelledby="upcoming-heading">
+        <section className="mt-12" aria-labelledby="upcoming-heading">
           <div className="flex flex-col gap-2">
             <h2
               id="upcoming-heading"
